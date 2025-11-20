@@ -1,0 +1,1110 @@
+modules:
+- module_id: baldlyrepo-architecture-components-reference
+  title: Architecture Components Reference
+  type: reference
+  file: baldlyrepo-architecture-components-reference.md
+  metadata:
+    tags:
+    - afterfileedit
+    - architecture
+    - asset
+    - asset-registry
+    - beforeshellexecution
+    - beforesubmitprompt
+    - commands-registry
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - meta-systems
+    - orchestration-cursor-commands
+    - production-systems
+    - reference
+    - registry
+    - system
+    - system-registry
+    - task-cursor-commands
+    - violations-system
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-architecture-overview
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-architecture-overview
+    learning_path: []
+    dependency_depth: 1
+    entry_points: false
+    glossary_terms:
+    - asset
+    - asset-registry
+    - commands-registry
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - meta-systems
+    - orchestration-cursor-commands
+    - production-systems
+    - registry
+    - system
+    - system-registry
+    - task-cursor-commands
+    - violations-system
+- module_id: baldlyrepo-architecture-framework
+  title: BaldlyRepo Architecture Framework
+  type: framework
+  file: baldlyrepo-architecture-framework.md
+  metadata:
+    tags:
+    - architecture
+    - cursor-commands-pattern
+    - cursor-rules-pattern
+    - domain-organized-assets-pattern
+    - framework
+    - registry-driven-navigation-pattern
+    - universal-system-pattern
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-architecture-overview
+    - baldlyrepo-registry-driven-navigation-pattern
+    - baldlyrepo-universal-system-pattern
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-architecture-overview
+    - baldlyrepo-registry-driven-navigation-pattern
+    - baldlyrepo-universal-system-pattern
+    learning_path: []
+    dependency_depth: 2
+    entry_points: false
+    glossary_terms:
+    - cursor-commands-pattern
+    - cursor-rules-pattern
+    - domain-organized-assets-pattern
+    - registry-driven-navigation-pattern
+    - universal-system-pattern
+- module_id: baldlyrepo-architecture-overview
+  title: BaldlyRepo Architecture Overview
+  type: overview
+  file: baldlyrepo-architecture-overview.md
+  metadata:
+    tags:
+    - architecture
+    - asset
+    - comprehensive-validation-flow
+    - cursor-commands
+    - cursor-commands-pattern
+    - cursor-hooks
+    - cursor-hooks-pattern
+    - cursor-rules
+    - cursor-rules-pattern
+    - domain-organized-assets-pattern
+    - navigation
+    - overview
+    - proactive-creation-flow
+    - reactive-governance-flow
+    - registry
+    - registry-driven-navigation-pattern
+    - system
+    - universal-system-pattern
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on: []
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain: []
+    learning_path: []
+    dependency_depth: 0
+    entry_points: true
+    glossary_terms:
+    - asset
+    - comprehensive-validation-flow
+    - cursor-commands
+    - cursor-commands-pattern
+    - cursor-hooks
+    - cursor-hooks-pattern
+    - cursor-rules
+    - cursor-rules-pattern
+    - domain-organized-assets-pattern
+    - proactive-creation-flow
+    - reactive-governance-flow
+    - registry
+    - registry-driven-navigation-pattern
+    - system
+    - universal-system-pattern
+- module_id: baldlyrepo-command-complexity-reference
+  title: Cursor Commands Complexity Reference
+  type: reference
+  file: baldlyrepo-command-complexity-reference.md
+  metadata:
+    tags:
+    - command
+    - cursor-commands
+    - governance
+    - orchestration-cursor-commands
+    - reference
+    - task-cursor-commands
+    - token-budget-pattern
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-command-pattern
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-command-pattern
+    learning_path: []
+    dependency_depth: 2
+    entry_points: false
+    glossary_terms:
+    - cursor-commands
+    - orchestration-cursor-commands
+    - task-cursor-commands
+    - token-budget-pattern
+- module_id: baldlyrepo-command-pattern
+  title: Cursor Commands Pattern
+  type: pattern
+  file: baldlyrepo-command-pattern.md
+  metadata:
+    tags:
+    - command
+    - command-execution-mechanism
+    - compositional-pattern
+    - cursor-commands
+    - cursor-commands-pattern
+    - cursor-rules
+    - cursor-rules-pattern
+    - cursor-hooks
+    - cursor-hooks-pattern
+    - governance
+    - orchestration-cursor-commands
+    - pattern
+    - task-cursor-commands
+    - token-budget-pattern
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-governance-overview
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    learning_path: []
+    dependency_depth: 1
+    entry_points: false
+    glossary_terms:
+    - compositional-pattern
+    - cursor-commands
+    - cursor-commands-pattern
+    - cursor-hooks
+    - cursor-hooks-pattern
+    - cursor-rules
+    - cursor-rules-pattern
+    - orchestration-cursor-commands
+    - pattern
+    - task-cursor-commands
+    - token-budget-pattern
+- module_id: baldlyrepo-command-template-specification
+  title: Cursor Commands Template Specification
+  type: specification
+  file: baldlyrepo-command-template-specification.md
+  metadata:
+    tags:
+    - command
+    - cursor-commands
+    - governance
+    - specification
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-command-pattern
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-command-pattern
+    learning_path: []
+    dependency_depth: 2
+    entry_points: false
+    glossary_terms:
+    - cursor-commands
+- module_id: baldlyrepo-compositional-pattern
+  title: Compositional Pattern
+  type: pattern
+  file: baldlyrepo-compositional-pattern.md
+  metadata:
+    tags:
+    - baldlyrepo-templates
+    - compositional-pattern
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - governance
+    - pattern
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-governance-overview
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    learning_path: []
+    dependency_depth: 1
+    entry_points: false
+    glossary_terms:
+    - compositional-pattern
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - pattern
+- module_id: baldlyrepo-comprehensive-validation-flow
+  title: Comprehensive Validation Flow
+  type: concept
+  file: baldlyrepo-comprehensive-validation-flow.md
+  metadata:
+    tags:
+    - comprehensive-validation-flow
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - flow
+    - governance
+    - process
+    - proactive-creation-flow
+    - reactive-governance-flow
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-governance-framework
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-command-pattern
+    - baldlyrepo-hooks-pattern
+    - baldlyrepo-rules-pattern
+    - baldlyrepo-governance-framework
+    learning_path: []
+    dependency_depth: 3
+    entry_points: false
+    glossary_terms:
+    - comprehensive-validation-flow
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - flow
+    - proactive-creation-flow
+    - reactive-governance-flow
+- module_id: baldlyrepo-creating-commands-tutorial
+  title: Creating Cursor Commands Tutorial
+  type: tutorial
+  file: baldlyrepo-creating-commands-tutorial.md
+  metadata:
+    tags:
+    - command
+    - cursor-commands
+    - cursor-commands-pattern
+    - governance
+    - tutorial
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-command-complexity-reference
+    - baldlyrepo-command-pattern
+    - baldlyrepo-command-template-specification
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-command-pattern
+    - baldlyrepo-command-complexity-reference
+    - baldlyrepo-command-template-specification
+    learning_path: []
+    dependency_depth: 3
+    entry_points: false
+    glossary_terms:
+    - cursor-commands
+    - cursor-commands-pattern
+- module_id: baldlyrepo-creating-hooks-tutorial
+  title: Creating Cursor Hooks Tutorial
+  type: tutorial
+  file: baldlyrepo-creating-hooks-tutorial.md
+  metadata:
+    tags:
+    - cursor-hooks
+    - cursor-hooks-pattern
+    - governance
+    - hook
+    - tutorial
+    - violations-system
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-hook-implementation-specification
+    - baldlyrepo-hook-types-reference
+    - baldlyrepo-hooks-pattern
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-hooks-pattern
+    - baldlyrepo-hook-implementation-specification
+    - baldlyrepo-hook-types-reference
+    learning_path: []
+    dependency_depth: 3
+    entry_points: false
+    glossary_terms:
+    - cursor-hooks
+    - cursor-hooks-pattern
+    - violations-system
+- module_id: baldlyrepo-domain-organized-assets-pattern
+  title: Domain-Organized Assets Pattern
+  type: pattern
+  file: baldlyrepo-domain-organized-assets-pattern.md
+  metadata:
+    tags:
+    - architecture
+    - asset
+    - assets
+    - domain-organized-assets-pattern
+    - pattern
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-architecture-overview
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-architecture-overview
+    learning_path: []
+    dependency_depth: 1
+    entry_points: false
+    glossary_terms:
+    - asset
+    - assets
+    - domain-organized-assets-pattern
+    - pattern
+- module_id: baldlyrepo-glossary
+  title: BaldlyRepo Methodology Glossary
+  type: glossary
+  file: baldlyrepo-glossary.md
+  metadata:
+    tags:
+    - reference
+    - glossary
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on: []
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain: []
+    learning_path: []
+    dependency_depth: 0
+    entry_points: true
+    glossary_terms: []
+- module_id: baldlyrepo-governance-framework
+  title: BaldlyRepo Governance Framework
+  type: framework
+  file: baldlyrepo-governance-framework.md
+  metadata:
+    tags:
+    - baldlyrepo-templates
+    - behavioral-cursor-rules
+    - compositional-pattern
+    - comprehensive-validation-flow
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - framework
+    - governance
+    - multi-layer-governance-pattern
+    - proactive-creation-flow
+    - reactive-governance-flow
+    - standards-cursor-rules
+    - violations-system
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-command-pattern
+    - baldlyrepo-governance-overview
+    - baldlyrepo-hooks-pattern
+    - baldlyrepo-rules-pattern
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-command-pattern
+    - baldlyrepo-hooks-pattern
+    - baldlyrepo-rules-pattern
+    learning_path: []
+    dependency_depth: 2
+    entry_points: false
+    glossary_terms:
+    - behavioral-cursor-rules
+    - compositional-pattern
+    - comprehensive-validation-flow
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - multi-layer-governance-pattern
+    - proactive-creation-flow
+    - reactive-governance-flow
+    - standards-cursor-rules
+    - violations-system
+- module_id: baldlyrepo-governance-operational-patterns
+  title: Governance Operational Patterns
+  type: concept
+  file: baldlyrepo-governance-operational-patterns.md
+  metadata:
+    tags:
+    - cursor-agent-loop
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - governance
+    - operational
+    - process
+    - react
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-governance-framework
+    - baldlyrepo-reactive-governance-flow
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-command-pattern
+    - baldlyrepo-hooks-pattern
+    - baldlyrepo-rules-pattern
+    - baldlyrepo-governance-framework
+    - baldlyrepo-reactive-governance-flow
+    learning_path: []
+    dependency_depth: 4
+    entry_points: false
+    glossary_terms:
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - react
+- module_id: baldlyrepo-governance-overview
+  title: BaldlyRepo Governance Overview
+  type: overview
+  file: baldlyrepo-governance-overview.md
+  metadata:
+    tags:
+    - baldlyrepo-templates
+    - behavioral-cursor-rules
+    - compositional-pattern
+    - comprehensive-validation-flow
+    - cursor-commands
+    - cursor-commands-pattern
+    - cursor-hooks
+    - cursor-hooks-pattern
+    - cursor-rules
+    - cursor-rules-pattern
+    - governance
+    - multi-layer-governance-pattern
+    - navigation
+    - overview
+    - proactive-creation-flow
+    - reactive-governance-flow
+    - standards-cursor-rules
+    - violations-system
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on: []
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain: []
+    learning_path: []
+    dependency_depth: 0
+    entry_points: true
+    glossary_terms:
+    - behavioral-cursor-rules
+    - compositional-pattern
+    - comprehensive-validation-flow
+    - cursor-commands
+    - cursor-commands-pattern
+    - cursor-hooks
+    - cursor-hooks-pattern
+    - cursor-rules
+    - cursor-rules-pattern
+    - multi-layer-governance-pattern
+    - proactive-creation-flow
+    - reactive-governance-flow
+    - standards-cursor-rules
+    - violations-system
+- module_id: baldlyrepo-hook-implementation-specification
+  title: Cursor Hooks Implementation Specification
+  type: specification
+  file: baldlyrepo-hook-implementation-specification.md
+  metadata:
+    tags:
+    - afterfileedit
+    - beforeshellexecution
+    - beforesubmitprompt
+    - cursor-hooks
+    - governance
+    - hook
+    - specification
+    - violations-system
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-hooks-pattern
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-hooks-pattern
+    learning_path: []
+    dependency_depth: 2
+    entry_points: false
+    glossary_terms:
+    - cursor-hooks
+    - violations-system
+- module_id: baldlyrepo-hook-types-reference
+  title: Cursor Hooks Types Reference
+  type: reference
+  file: baldlyrepo-hook-types-reference.md
+  metadata:
+    tags:
+    - afterfileedit
+    - beforeshellexecution
+    - beforesubmitprompt
+    - cursor-hooks
+    - governance
+    - hook
+    - reference
+    - violations-system
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-hooks-pattern
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-hooks-pattern
+    learning_path: []
+    dependency_depth: 2
+    entry_points: false
+    glossary_terms:
+    - cursor-hooks
+    - violations-system
+- module_id: baldlyrepo-hooks-pattern
+  title: Cursor Hooks Pattern
+  type: pattern
+  file: baldlyrepo-hooks-pattern.md
+  metadata:
+    tags:
+    - afterfileedit
+    - beforeshellexecution
+    - beforesubmitprompt
+    - compositional-pattern
+    - cursor-commands
+    - cursor-commands-pattern
+    - cursor-hooks
+    - cursor-hooks-pattern
+    - cursor-rules
+    - cursor-rules-pattern
+    - governance
+    - hook
+    - pattern
+    - standards-cursor-rules
+    - violations-system
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-governance-overview
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    learning_path: []
+    dependency_depth: 1
+    entry_points: false
+    glossary_terms:
+    - compositional-pattern
+    - cursor-commands
+    - cursor-commands-pattern
+    - cursor-hooks
+    - cursor-hooks-pattern
+    - cursor-rules
+    - cursor-rules-pattern
+    - pattern
+    - standards-cursor-rules
+    - violations-system
+- module_id: baldlyrepo-meta-system-pattern
+  title: Meta-System Pattern
+  type: pattern
+  file: baldlyrepo-meta-system-pattern.md
+  metadata:
+    tags:
+    - architecture
+    - meta-system-pattern
+    - meta-systems
+    - pattern
+    - system
+    - universal-system-pattern
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-universal-system-pattern
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-architecture-overview
+    - baldlyrepo-universal-system-pattern
+    learning_path: []
+    dependency_depth: 2
+    entry_points: false
+    glossary_terms:
+    - meta-system-pattern
+    - meta-systems
+    - pattern
+    - system
+    - universal-system-pattern
+- module_id: baldlyrepo-multi-layer-governance-pattern
+  title: Multi-Layer Governance Pattern
+  type: pattern
+  file: baldlyrepo-multi-layer-governance-pattern.md
+  metadata:
+    tags:
+    - baldlyrepo-templates
+    - compositional-pattern
+    - comprehensive-validation-flow
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - governance
+    - multi-layer-governance-pattern
+    - pattern
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-governance-overview
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    learning_path: []
+    dependency_depth: 1
+    entry_points: false
+    glossary_terms:
+    - compositional-pattern
+    - comprehensive-validation-flow
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - multi-layer-governance-pattern
+    - pattern
+- module_id: baldlyrepo-proactive-creation-flow
+  title: Proactive Creation Flow
+  type: concept
+  file: baldlyrepo-proactive-creation-flow.md
+  metadata:
+    tags:
+    - baldlyrepo-templates
+    - comprehensive-validation-flow
+    - cursor-rules
+    - flow
+    - governance
+    - process
+    - proactive-creation-flow
+    - reactive-governance-flow
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-governance-framework
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-command-pattern
+    - baldlyrepo-hooks-pattern
+    - baldlyrepo-rules-pattern
+    - baldlyrepo-governance-framework
+    learning_path: []
+    dependency_depth: 3
+    entry_points: false
+    glossary_terms:
+    - comprehensive-validation-flow
+    - cursor-rules
+    - flow
+    - proactive-creation-flow
+    - reactive-governance-flow
+- module_id: baldlyrepo-reactive-governance-flow
+  title: Reactive Governance Flow
+  type: concept
+  file: baldlyrepo-reactive-governance-flow.md
+  metadata:
+    tags:
+    - comprehensive-validation-flow
+    - cursor-commands
+    - cursor-hooks
+    - flow
+    - governance
+    - process
+    - proactive-creation-flow
+    - reactive-governance-flow
+    - violations-system
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-governance-framework
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-command-pattern
+    - baldlyrepo-hooks-pattern
+    - baldlyrepo-rules-pattern
+    - baldlyrepo-governance-framework
+    learning_path: []
+    dependency_depth: 3
+    entry_points: false
+    glossary_terms:
+    - comprehensive-validation-flow
+    - cursor-commands
+    - cursor-hooks
+    - flow
+    - proactive-creation-flow
+    - reactive-governance-flow
+    - violations-system
+- module_id: baldlyrepo-registry-driven-navigation-pattern
+  title: Registry-Driven Navigation Pattern
+  type: pattern
+  file: baldlyrepo-registry-driven-navigation-pattern.md
+  metadata:
+    tags:
+    - architecture
+    - asset-registry
+    - commands-registry
+    - navigation
+    - pattern
+    - registry
+    - registry-discovery-mechanism
+    - registry-driven-navigation-pattern
+    - system-registry
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-architecture-overview
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-architecture-overview
+    learning_path: []
+    dependency_depth: 1
+    entry_points: false
+    glossary_terms:
+    - asset-registry
+    - commands-registry
+    - pattern
+    - registry
+    - registry-discovery-mechanism
+    - registry-driven-navigation-pattern
+    - system-registry
+- module_id: baldlyrepo-rule-structure-specification
+  title: Cursor Rules Structure Specification
+  type: specification
+  file: baldlyrepo-rule-structure-specification.md
+  metadata:
+    tags:
+    - cursor-rules
+    - governance
+    - rule
+    - specification
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-rules-pattern
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-rules-pattern
+    learning_path: []
+    dependency_depth: 2
+    entry_points: false
+    glossary_terms:
+    - cursor-rules
+- module_id: baldlyrepo-rule-types-reference
+  title: Cursor Rules Types Reference
+  type: reference
+  file: baldlyrepo-rule-types-reference.md
+  metadata:
+    tags:
+    - behavioral-cursor-rules
+    - cursor-rules
+    - governance
+    - reference
+    - rules-application-mechanisms
+    - rule
+    - standards-cursor-rules
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-rules-pattern
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-rules-pattern
+    learning_path: []
+    dependency_depth: 2
+    entry_points: false
+    glossary_terms:
+    - behavioral-cursor-rules
+    - cursor-rules
+    - rules-application-mechanisms
+    - standards-cursor-rules
+- module_id: baldlyrepo-rules-pattern
+  title: Cursor Rules Pattern
+  type: pattern
+  file: baldlyrepo-rules-pattern.md
+  metadata:
+    tags:
+    - behavioral-cursor-rules
+    - compositional-pattern
+    - cursor-commands
+    - cursor-commands-pattern
+    - cursor-hooks
+    - cursor-hooks-pattern
+    - cursor-rules
+    - cursor-rules-pattern
+    - governance
+    - pattern
+    - rules-application-mechanisms
+    - rules-discovery
+    - rule
+    - standards-cursor-rules
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-governance-overview
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    learning_path: []
+    dependency_depth: 1
+    entry_points: false
+    glossary_terms:
+    - behavioral-cursor-rules
+    - compositional-pattern
+    - cursor-commands
+    - cursor-commands-pattern
+    - cursor-hooks
+    - cursor-hooks-pattern
+    - cursor-rules
+    - cursor-rules-pattern
+    - pattern
+    - rules-application-mechanisms
+    - standards-cursor-rules
+- module_id: baldlyrepo-universal-system-pattern
+  title: Universal System Pattern
+  type: pattern
+  file: baldlyrepo-universal-system-pattern.md
+  metadata:
+    tags:
+    - architecture
+    - pattern
+    - system
+    - universal-system-pattern
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-architecture-overview
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-architecture-overview
+    learning_path: []
+    dependency_depth: 1
+    entry_points: false
+    glossary_terms:
+    - pattern
+    - system
+    - universal-system-pattern
+- module_id: baldlyrepo-using-governance-patterns-tutorial
+  title: Using Governance Patterns Tutorial
+  type: tutorial
+  file: baldlyrepo-using-governance-patterns-tutorial.md
+  metadata:
+    tags:
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - governance
+    - reactive-governance-flow
+    - tutorial
+    - violations-system
+    status: draft
+    version: 1.0.0
+  relationships:
+    depends_on:
+    - baldlyrepo-governance-operational-patterns
+    uses: []
+    informs: []
+    constrains: []
+    refers_to: []
+    replaces: []
+  computed:
+    prerequisite_chain:
+    - baldlyrepo-governance-overview
+    - baldlyrepo-command-pattern
+    - baldlyrepo-hooks-pattern
+    - baldlyrepo-rules-pattern
+    - baldlyrepo-governance-framework
+    - baldlyrepo-reactive-governance-flow
+    - baldlyrepo-governance-operational-patterns
+    learning_path: []
+    dependency_depth: 5
+    entry_points: false
+    glossary_terms:
+    - cursor-commands
+    - cursor-hooks
+    - cursor-rules
+    - reactive-governance-flow
+    - violations-system
